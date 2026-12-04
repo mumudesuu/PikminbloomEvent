@@ -38,13 +38,13 @@ ul{margin:0;padding-left:20px}li{margin:4px 0}
 <div class="sub">韓國・首爾、釜山（免費）</div>
 <section class="card"><h2>活動日期（韓國當地日期）</h2><ul><li><b>清涼里</b>：10/23 ～ 11/8（已結束）</li><li><b>蠶室</b>：11/13 ～ 11/22</li><li><b>釜山本店</b>：12/4 ～ 12/13</li></ul><div class="note">韓國時間比台灣快 1 小時。</div></section>
 <section class="card"><h2>地點</h2><ul><li><b>清涼里</b>：樂天百貨清涼里店 B1 連結車站（首爾東大門區王山路 200 號）</li><li><b>蠶室</b>：樂天世界百貨 B1 活動館（首爾松坡區奧林匹克路 300 號）</li><li><b>釜山本店</b>：樂天百貨釜山店 B1 活動館（釜山鎮區伽倻大路 772 號）</li></ul></section>
-<section class="card"><h2>應用程式內活動</h2><ul><li>活動期間在對應場地打開 App，會出現 <b>1 個特殊地點</b>。</li><li>向下滑動可獲得金色花苗，會長成<b>紅色照片鈕扣徽章</b>飾品皮克敏，並獲得<b>明信片</b>。</li><li>每位玩家在完整活動期間只能獲得 1 盆金色花苗。</li><li>徽章與明信片的圖樣，每個場地都不相同。</li></ul><div class="note">建議使用 App v156 或更新版本。</div></section>
-<section class="card"><h2><span>📍 特殊地點座標</span><button class="cp" id="all">複製全部</button></h2><div class="g" id="g"></div><div class="note">清涼里與釜山本店的座標尚未提供。</div></section>
+<section class="card"><h2>應用程式內活動</h2><ul><li>活動期間在對應場地打開 App，會出現 <b>1 個特殊地點</b>。</li><li>向下滑動可獲得金色花苗，會長成<b>紅色照片鈕扣徽章</b>飾品皮克敏，並獲得<b>明信片</b>。</li><li>每位玩家在完整活動期間只能獲得 1 盆金色花苗。</li><li>徽章與明信片的圖樣，每個場地都不相同。</li><li>釜山場的獎勵（玩家整理）：金色花苗 1 盆、明信片 1 張、活動徽章 1 個。建議隊伍先放好喜歡的皮克敏再去拍。</li></ul><div class="note">建議使用 App v156 或更新版本。</div></section>
+<section class="card"><h2><span>📍 特殊地點座標</span><button class="cp" id="all">複製全部</button></h2><div class="g" id="g"></div><div class="note">清涼里、蠶室、釜山本店的座標都已提供。</div></section>
 <div class="src">資訊來源：<a href="https://pikminbloom.com/zh_hant/news/oct26-lotte" target="_blank" rel="noopener">https://pikminbloom.com/zh_hant/news/oct26-lotte</a></div>
 </main>
 <div id="t"></div>
 <script>
-var P=[["蠶室・樂天世界百貨", "特殊地點・金色花苗（紅色照片鈕扣徽章）", "37.51318, 127.10181"]];
+var P=[["清涼里・樂天百貨清涼里店", "特殊地點・金色花苗（紅色照片鈕扣徽章）", "37.5801, 127.045"], ["蠶室・樂天世界百貨", "特殊地點・金色花苗（紅色照片鈕扣徽章）", "37.51318, 127.10181"], ["釜山本店・樂天百貨釜山店", "特殊地點・金色花苗（紅色照片鈕扣徽章）", "35.1575, 129.05669"]];
 var T=document.getElementById('t'),tm;
 function toast(m){T.textContent=m;T.className='s';clearTimeout(tm);tm=setTimeout(function(){T.className=''},1400)}
 function copy(txt,msg){function fb(){var a=document.createElement('textarea');a.value=txt;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');toast(msg)}catch(e){toast('複製失敗')}document.body.removeChild(a)}
